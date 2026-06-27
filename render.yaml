@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: bfhl-api
+    runtime: java
+    plan: free
+    javaVersion: 17
+    buildCommand: mvn clean package -DskipTests
+    startCommand: java -jar target/bfhl-api-0.0.1.jar
+    envVars:
+      - key: PORT
+        value: 10000
